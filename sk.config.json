@@ -1,0 +1,24 @@
+{
+  "$schema": "./node_modules/@skathi-native/runtime/sk.config.schema.json",
+  "name": "skathi-shader-collections",
+  "productName": "Skathi Shader Collections",
+  "version": "0.1.0",
+  "platforms": [
+    "windows"
+  ],
+  "publishDevtools": false,
+  "window": {
+    "title": "Skathi Shader Collections",
+    "backdrop": "mica",
+    "width": 760,
+    "height": 520,
+    "titleBarStyle": "default"
+  },
+  "assets": [
+    "assets"
+  ],
+  "windows": {
+    "exeName": "Skathi Shader Collections",
+    "icon": "icon.png"
+  }
+}
