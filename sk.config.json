@@ -9,13 +9,22 @@
   "publishDevtools": false,
   "window": {
     "title": "Skathi Shader Collections",
-    "backdrop": "mica",
-    "width": 760,
-    "height": 520,
-    "titleBarStyle": "default"
+    "theme": "dark",
+    "backdrop": "none",
+    "width": 1320,
+    "height": 844,
+    "minWidth": 460,
+    "minHeight": 480,
+    "titleBarStyle": "hidden",
+    "titleBarHeight": 54,
+    "titleBarOverlay": {
+      "color": "#111114",
+      "symbolColor": "#dedee3"
+    }
   },
   "assets": [
-    "assets"
+    "shaders",
+    "licenses"
   ],
   "windows": {
     "exeName": "Skathi Shader Collections",

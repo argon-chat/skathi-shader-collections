@@ -16,9 +16,10 @@
   },
   "devDependencies": {
     "@skathi-native/cli": "^0.12.0",
-    "vite-plus": "^1.7.0",
+    "@skathi-native/test": "^0.12.0",
     "@vitejs/plugin-vue": "^6.0.11",
     "typescript": "^6",
+    "vite-plus": "^1.7.0",
     "vue-tsc": "^3"
   }
 }
